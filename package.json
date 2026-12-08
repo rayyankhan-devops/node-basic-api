@@ -4,9 +4,11 @@
   "description": "A minimal Node.js and Express REST API with a health check endpoint.",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
   "dependencies": {
-    "express": "^4.21.2"
+    "express": "^4.21.2",
+    "nodemon": "^3.1.14"
   }
 }
